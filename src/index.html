@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Timeline</title>
+  </head>
+  <body>
+    <div class="timeline">
+      <div class="timeline-posts"></div>
+
+      <form class="timeline-form">
+        <input
+          class="timeline-input"
+          type="text"
+          placeholder="Введите текст..."
+        />
+      </form>
+
+      <div class="coords-modal">
+        <div class="coords-modal-content">
+          <h3>Что-то пошло не так</h3>
+          <p>
+            К сожалению, нам не удалось определить ваше местоположение.
+            Пожалуйста, введите координаты вручную.
+          </p>
+          <p>Широта и долгота через запятую</p>
+          <input
+            class="coords-input"
+            type="text"
+            placeholder="Например: 51.50851, -0.12572"
+          />
+          <div class="coords-error"></div>
+          <form class="coords-form">
+            <button type="submit">ОК</button>
+            <button type="button" class="coords-cancel">Отмена</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
